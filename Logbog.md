@@ -1,6 +1,6 @@
 ### Logbog for [11/02/20 (uge 7)](https://docs.google.com/document/d/1I5lp-MuRRrZz_ra5_5sjXgL4uTq53ylayyGqfrhp_JY/edit)
 
-uge 8
+### Logbog for [18/02/20 (uge 8)]
 
 uge 9
 
