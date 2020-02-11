@@ -1,1 +1,1 @@
-### Vejledermøde: [18/02/2020](https://docs.google.com/document/d/1IwVE61f0va7iR5uL9wcSK-IPN7IYGpUWAUZsleWlNcE/edit)
+[Uge 7](https://docs.google.com/document/d/1IwVE61f0va7iR5uL9wcSK-IPN7IYGpUWAUZsleWlNcE/edit#)
