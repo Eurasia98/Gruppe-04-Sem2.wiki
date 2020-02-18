@@ -2,7 +2,11 @@
 
 ### Logbog for [18/02/20 (uge 8)](https://docs.google.com/document/d/1mzvz6k10UHeUNxMtrP8VDYjcjmxKiQgVNgCI6dhPu0U)
 
+### Logbog for [19/02/20 (uge 8)](https://docs.google.com/document/d/1nMGO-DtG14E6pGbLrI8-NeVbqfgurULWkodV2BqtaKI)
+
 ### Logbog for [25/02/20 (uge 9)](https://docs.google.com/document/d/1uxzczdvXwRLNncCa_v7cBogc7GqF_PCjgmJ-0VDvtZY)
+
+### Logbog for [26/02/20 (uge 9)](https://docs.google.com/document/d/1c3jm8IEMEr9O6kJGyODiPL0HTN1KBhv7iAcwUmS6AS4)
 
 ### Logbog for [03/03/20 (uge 10)](https://docs.google.com/document/d/13uS79jpLbHd3KByxnlN4WPug9ZrVHSH4GoF4KsNTGEs)
 
