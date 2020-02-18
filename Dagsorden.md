@@ -2,9 +2,9 @@
 
 ### Dagsorden for [19/02/20 (Uge 8)](https://docs.google.com/document/d/1FhMK-rnUnCTrX4xwskaYbyQvYjdwXaRx5TDEH4i3G00)
 
-### Dagsorden for [19/02/20 (Uge 9)](https://docs.google.com/document/d/11NsFt98Ij2g6Idxi-k95Bc2Z8kA5gqu3yT4dyj1aDtc)
+### Dagsorden for [25/02/20 (Uge 9)](https://docs.google.com/document/d/11NsFt98Ij2g6Idxi-k95Bc2Z8kA5gqu3yT4dyj1aDtc)
 
-### Dagsorden for [19/02/20 (Uge 9)](https://docs.google.com/document/d/17Vry5zbHyf6rvk9Hi5pWASidzmbufeGHomaNio6NA9I)
+### Dagsorden for [26/02/20 (Uge 9)](https://docs.google.com/document/d/17Vry5zbHyf6rvk9Hi5pWASidzmbufeGHomaNio6NA9I)
 
 ### Dagsorden for [03/03/20 (Uge 10)](https://docs.google.com/document/d/1M9FZl0EBWF0Iob8VhfAOnodsDGPmIY7L4nuFhH82Gpw)
 
