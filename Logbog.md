@@ -4,7 +4,7 @@
 
 ### Logbog for [25/02/20 (uge 9)](https://docs.google.com/document/d/1uxzczdvXwRLNncCa_v7cBogc7GqF_PCjgmJ-0VDvtZY/edit?usp=sharing)
 
-### Logbog for [03/03/20 (uge 10)](https://docs.google.com/document/d/13uS79jpLbHd3KByxnlN4WPug9ZrVHSH4GoF4KsNTGEs/edit?usp=sharing)
+### Logbog for [03/03/20 (uge 10)](https://docs.google.com/document/d/13uS79jpLbHd3KByxnlN4WPug9ZrVHSH4GoF4KsNTGEs)
 
 ### Logbog for [10/03/20 (uge 11)](https://docs.google.com/document/d/1PM6KL6xH4rppvUfg-ahVko0pf1H0c8uMRCdl59iBaOE/edit?usp=sharing)
 
